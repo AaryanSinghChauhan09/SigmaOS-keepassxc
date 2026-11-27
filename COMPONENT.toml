@@ -1,0 +1,8 @@
+[component]
+name = "keepassxc"
+version = "0.1.0"
+category = "security"
+description = "SigmaOS password manager integration"
+maintainer = "AaryanSinghChauhan09"
+license = "GPL-3.0-or-later"
+rolling = true
