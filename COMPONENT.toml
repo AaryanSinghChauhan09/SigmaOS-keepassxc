@@ -6,3 +6,10 @@ description = "SigmaOS password manager integration"
 maintainer = "AaryanSinghChauhan09"
 license = "GPL-3.0-or-later"
 rolling = true
+
+[consolidation]
+status = "consolidated"
+into = "SigmaOS-launch"
+date = "2026-12-08"
+note = "Empty scaffold repo (metadata only, no implementation). Working alternative exists in SigmaOS-launch. Repo archived (reversible via unarchive)."
+
