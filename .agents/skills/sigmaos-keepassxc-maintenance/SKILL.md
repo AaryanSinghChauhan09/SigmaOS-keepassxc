@@ -1,6 +1,6 @@
 ---
 name: sigmaos-keepassxc-maintenance
-description: Maintain SigmaOS-keepassxc (system): SigmaOS password manager integration
+description: "Maintain SigmaOS-keepassxc (system): SigmaOS password manager integration"
 ---
 
 # SigmaOS-keepassxc Maintenance & Parity Skill
