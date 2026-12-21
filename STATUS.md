@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** SigmaOS password manager integration
+- **Description:** **Scaffold component** — placeholder slot for a KeePassXC-compatible
 - **Working State:** **Implemented (Tests Missing/Unverified)**
 - **Component Metadata:** Name `keepassxc` · Version `0.1.0` · Kind `app_integration` · Category `security`
 - **Declared Maturity:** `Unspecified` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
