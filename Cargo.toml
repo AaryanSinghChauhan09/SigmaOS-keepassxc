@@ -3,7 +3,7 @@ name = "sigmaos-keepassxc"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "**Scaffold component** â placeholder slot for a KeePassXC-compatible"
+description = "**Scaffold component** — placeholder slot for a KeePassXC-compatible"
 [[bin]]
 name = "sigmaos-keepassxc"
 path = "src/main.rs"
