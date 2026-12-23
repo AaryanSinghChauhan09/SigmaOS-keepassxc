@@ -1,5 +1,5 @@
 [component]
-name = "keepassxc"
+name = "SigmaOS-keepassxc"
 version = "0.1.0"
 category = "security"
 description = "**Scaffold component** — placeholder slot for a KeePassXC-compatible"
